@@ -3,11 +3,11 @@ This repository contains my personal notes and practice exercises from [The Comp
  on Udemy.
 
 ## Contents
-Course Notes: Personal annotations and key concepts learned throughout the bootcamp
+<p>Course Notes: Personal annotations and key concepts learned throughout the bootcamp
+<p>Database File: Complete database (TAR file) used to test and practice the SQL code from my notes
+<p>A quick reference guide for common SQL commands and syntax. 
+<p><i>Please note: This PDF is a supplementary resource and not part of the original course materials.</i>
 
-Database File: Complete database (TAR file) used to test and practice the SQL code from my notes
-
-SQL Reference PDF: Quick reference guide for SQL commands and syntax
 ## About
 These materials serve as a personal study reference, including a complete database environment for testing SQL queries and concepts covered in the bootcamp course.
 
