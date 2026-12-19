@@ -77,7 +77,7 @@ Para apagar tudo, inclusive o volume: `docker compose down -v`.
 |---|---|---|---|
 | 00 | [Modelo de dados](00-schema.md) | schema, seed, decisões de modelagem | ✅ feito |
 | 01 | [SQL fundamentals](modules/01-sql-fundamentals.md) | joins, agregações, GROUP BY/HAVING, constraints · [exercícios](exercises/01-sql-fundamentals.md) | ✅ feito |
-| 02 | Indexes | B-tree, composto (ordem das colunas), parcial, de expressão, covering (INCLUDE); quando um índice não é usado | ⏳ pendente |
+| 02 | [Indexes](modules/02-indexes.md) | B-tree, composto (ordem das colunas), parcial, de expressão, covering (INCLUDE); quando um índice não é usado · [exercícios](exercises/02-indexes.md) | ✅ feito |
 | 03 | EXPLAIN ANALYZE | seq scan vs index scan vs bitmap, custos, BUFFERS, estatísticas | ⏳ pendente |
 | 04 | Transactions & concurrency | níveis de isolamento, FOR UPDATE, SKIP LOCKED, deadlocks, EXCLUDE com tstzrange | ⏳ pendente |
 | 05 | Advanced SQL | CTEs, CTE recursiva, window functions, UPSERT (ON CONFLICT) | ⏳ pendente |
