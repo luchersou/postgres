@@ -1,0 +1,56 @@
+{
+  "categorias": [
+    { "id": 1, "nome": "Eletrônicos",  "categoria_pai_id": null },
+    { "id": 2, "nome": "Informática",  "categoria_pai_id": 1 },
+    { "id": 3, "nome": "Periféricos",  "categoria_pai_id": 2 },
+    { "id": 4, "nome": "Livros",       "categoria_pai_id": null }
+  ],
+
+  "produtos": [
+    { "id": 1, "nome": "Notebook",        "categoria_id": 2, "preco": 4500.00, "estoque": 5,  "tags": ["trabalho", "portatil"], "ativo": true },
+    { "id": 2, "nome": "Mouse",           "categoria_id": 3, "preco": 120.00,  "estoque": 30, "tags": ["sem-fio"],              "ativo": true },
+    { "id": 3, "nome": "Teclado",         "categoria_id": 3, "preco": 250.00,  "estoque": 0,  "tags": ["mecanico"],             "ativo": true },
+    { "id": 4, "nome": "Monitor",         "categoria_id": 2, "preco": 1200.00, "estoque": 8,  "tags": ["trabalho"],             "ativo": true },
+    { "id": 5, "nome": "SQL na Prática",  "categoria_id": 4, "preco": 90.00,   "estoque": 15, "tags": ["banco-de-dados"],       "ativo": true },
+    { "id": 6, "nome": "Fone de Ouvido",  "categoria_id": 1, "preco": 300.00,  "estoque": 10, "tags": [],                       "ativo": false }
+  ],
+
+  "clientes": [
+    { "id": 1, "nome": "Ana Souza",     "email": "ana@email.com",    "cpf": "11122233344", "telefone": "41999990001", "cidade": "Curitiba",     "estado": "PR", "ativo": true },
+    { "id": 2, "nome": "Caio Lima",     "email": "caio@email.com",   "cpf": "22233344455", "telefone": null,          "cidade": "São Paulo",    "estado": "SP", "ativo": true },
+    { "id": 3, "nome": "Júlia Martins", "email": "julia@email.com",  "cpf": "33344455566", "telefone": "41999990003", "cidade": "Curitiba",     "estado": "PR", "ativo": true },
+    { "id": 4, "nome": "Marcos Alves",  "email": "marcos@email.com", "cpf": "44455566677", "telefone": null,          "cidade": "Porto Alegre", "estado": "RS", "ativo": false },
+    { "id": 5, "nome": "Paula Rocha",   "email": "paula@email.com",  "cpf": "55566677788", "telefone": "81999990005", "cidade": "Recife",       "estado": "PE", "ativo": true }
+  ],
+
+  "funcionarios": [
+    { "id": 1, "nome": "Carla Mendes", "cargo": "Gerente",     "salario": 9000.00, "gerente_id": null, "admitido_em": "2020-03-01" },
+    { "id": 2, "nome": "Bruno Costa",  "cargo": "Vendedor",    "salario": 3500.00, "gerente_id": 1,    "admitido_em": "2022-06-15" },
+    { "id": 3, "nome": "Diego Ramos",  "cargo": "Vendedor",    "salario": 3200.00, "gerente_id": 1,    "admitido_em": "2024-01-10" },
+    { "id": 4, "nome": "Elisa Nunes",  "cargo": "Estoquista",  "salario": 2800.00, "gerente_id": 1,    "admitido_em": "2025-08-04" }
+  ],
+
+  "pedidos": [
+    { "id": 1, "cliente_id": 1, "vendedor_id": 2, "status": "entregue",  "data": "2026-10-05" },
+    { "id": 2, "cliente_id": 1, "vendedor_id": 3, "status": "pago",      "data": "2026-11-12" },
+    { "id": 3, "cliente_id": 2, "vendedor_id": 2, "status": "enviado",   "data": "2026-11-20" },
+    { "id": 4, "cliente_id": 3, "vendedor_id": 3, "status": "pendente",  "data": "2026-12-10" },
+    { "id": 5, "cliente_id": 4, "vendedor_id": 2, "status": "cancelado", "data": "2026-09-15" }
+  ],
+
+  "itens_pedido": [
+    { "pedido_id": 1, "produto_id": 1, "quantidade": 1, "preco_unitario": 4500.00 },
+    { "pedido_id": 1, "produto_id": 2, "quantidade": 1, "preco_unitario": 120.00 },
+    { "pedido_id": 2, "produto_id": 4, "quantidade": 2, "preco_unitario": 1200.00 },
+    { "pedido_id": 3, "produto_id": 5, "quantidade": 2, "preco_unitario": 90.00 },
+    { "pedido_id": 3, "produto_id": 2, "quantidade": 1, "preco_unitario": 120.00 },
+    { "pedido_id": 4, "produto_id": 1, "quantidade": 1, "preco_unitario": 4500.00 },
+    { "pedido_id": 5, "produto_id": 3, "quantidade": 1, "preco_unitario": 250.00 }
+  ],
+
+  "pagamentos": [
+    { "id": 1, "pedido_id": 1, "metodo": "pix",    "valor": 4620.00, "data": "2026-10-05" },
+    { "id": 2, "pedido_id": 2, "metodo": "cartao", "valor": 2400.00, "data": "2026-11-12" },
+    { "id": 3, "pedido_id": 3, "metodo": "boleto", "valor": 300.00,  "data": "2026-11-21" }
+  ]
+}
