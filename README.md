@@ -82,7 +82,7 @@ Para apagar tudo, inclusive o volume: `docker compose down -v`.
 | 04 | [Transactions & concurrency](modules/04-transactions-concurrency.md) | níveis de isolamento, FOR UPDATE, SKIP LOCKED, deadlocks, EXCLUDE com tstzrange · [exercícios](exercises/04-transactions-concurrency.md) | ✅ feito |
 | 05 | [Advanced SQL](modules/05-advanced-sql.md) | CTEs, CTE recursiva, window functions, UPSERT (ON CONFLICT), MERGE · [exercícios](exercises/05-advanced-sql.md) | ✅ feito |
 | 06 | [JSONB & full-text search](modules/06-jsonb-full-text-search.md) | operadores, índice GIN, tsvector · [exercícios](exercises/06-jsonb-full-text-search.md) | ✅ feito |
-| 07 | Row Level Security & multi-tenancy | políticas por tenant_id, current_setting, integração com Supabase | ⏳ pendente |
+| 07 | [Row Level Security & multi-tenancy](modules/07-rls-multi-tenancy.md) | políticas por tenant_id, current_setting, integração com Supabase · [exercícios](exercises/07-rls-multi-tenancy.md) | ✅ feito |
 | 08 | Safe migrations | ADD COLUMN com default, CREATE INDEX CONCURRENTLY, NOT VALID + VALIDATE, locks | ⏳ pendente |
 | 09 | Connection pooling & ORMs | serverless e conexões, PgBouncer/Supavisor, SQL gerado pelo Prisma | ⏳ pendente |
 | 10 | MVCC, VACUUM & bloat | versões de linha, dead tuples, autovacuum, pg_stat_user_tables | ⏳ pendente |
