@@ -83,7 +83,7 @@ Para apagar tudo, inclusive o volume: `docker compose down -v`.
 | 05 | [Advanced SQL](modules/05-advanced-sql.md) | CTEs, CTE recursiva, window functions, UPSERT (ON CONFLICT), MERGE · [exercícios](exercises/05-advanced-sql.md) | ✅ feito |
 | 06 | [JSONB & full-text search](modules/06-jsonb-full-text-search.md) | operadores, índice GIN, tsvector · [exercícios](exercises/06-jsonb-full-text-search.md) | ✅ feito |
 | 07 | [Row Level Security & multi-tenancy](modules/07-rls-multi-tenancy.md) | políticas por tenant_id, current_setting, integração com Supabase · [exercícios](exercises/07-rls-multi-tenancy.md) | ✅ feito |
-| 08 | Safe migrations | ADD COLUMN com default, CREATE INDEX CONCURRENTLY, NOT VALID + VALIDATE, locks | ⏳ pendente |
+| 08 | [Safe migrations](modules/08-safe-migrations.md) | ADD COLUMN com default, CREATE INDEX CONCURRENTLY, NOT VALID + VALIDATE, locks · [exercícios](exercises/08-safe-migrations.md) | ✅ feito |
 | 09 | Connection pooling & ORMs | serverless e conexões, PgBouncer/Supavisor, SQL gerado pelo Prisma | ⏳ pendente |
 | 10 | MVCC, VACUUM & bloat | versões de linha, dead tuples, autovacuum, pg_stat_user_tables | ⏳ pendente |
 | 11 | Partitioning | audit_logs particionada por mês, partition pruning | ⏳ pendente |
