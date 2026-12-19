@@ -79,7 +79,7 @@ Para apagar tudo, inclusive o volume: `docker compose down -v`.
 | 01 | [SQL fundamentals](modules/01-sql-fundamentals.md) | joins, agregações, GROUP BY/HAVING, constraints · [exercícios](exercises/01-sql-fundamentals.md) | ✅ feito |
 | 02 | [Indexes](modules/02-indexes.md) | B-tree, composto (ordem das colunas), parcial, de expressão, covering (INCLUDE); quando um índice não é usado · [exercícios](exercises/02-indexes.md) | ✅ feito |
 | 03 | [EXPLAIN ANALYZE](modules/03-explain-analyze.md) | seq scan vs index scan vs bitmap, joins, work_mem, custos, BUFFERS, estatísticas · [exercícios](exercises/03-explain-analyze.md) | ✅ feito |
-| 04 | Transactions & concurrency | níveis de isolamento, FOR UPDATE, SKIP LOCKED, deadlocks, EXCLUDE com tstzrange | ⏳ pendente |
+| 04 | [Transactions & concurrency](modules/04-transactions-concurrency.md) | níveis de isolamento, FOR UPDATE, SKIP LOCKED, deadlocks, EXCLUDE com tstzrange · [exercícios](exercises/04-transactions-concurrency.md) | ✅ feito |
 | 05 | Advanced SQL | CTEs, CTE recursiva, window functions, UPSERT (ON CONFLICT) | ⏳ pendente |
 | 06 | JSONB & full-text search | operadores, índice GIN, tsvector | ⏳ pendente |
 | 07 | Row Level Security & multi-tenancy | políticas por tenant_id, current_setting, integração com Supabase | ⏳ pendente |
